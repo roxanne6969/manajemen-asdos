@@ -14,7 +14,7 @@ Platform Rekrutmen & Manajemen Tugas Asisten Dosen (Asdos) untuk kampus.
 - PHP 8.3+
 - Composer
 - Node.js 18+ & npm
-- MySQL (via Laragon atau standalone)
+- MySQL 
 
 ## Setup
 
